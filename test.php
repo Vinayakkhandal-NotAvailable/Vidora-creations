@@ -1,0 +1,1 @@
+<?php require 'config/database.php'; $db = Database::getConnection(); $stmt = $db->query('SELECT user_id, SUM(amount) as bal FROM wallet_transactions GROUP BY user_id'); print_r($stmt->fetchAll(PDO::FETCH_ASSOC));

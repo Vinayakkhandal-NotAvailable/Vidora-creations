@@ -1,0 +1,12 @@
+{
+  "name": "vidora",
+  "description": "Creator Economy & Influencer Marketing SaaS Platform",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
